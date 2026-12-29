@@ -14,7 +14,7 @@ author_profile: true
 
 {% include base_path %}
 
-# Working Paper
+# Working Papers
 
 ## When Wholesalers Join the Cartel: Vertical Coordination in Gasoline Markets
 
